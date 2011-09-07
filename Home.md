@@ -7,9 +7,11 @@ With CMake one can easily
 
 ## Why not to use official building system?
 
+There is nothing wrong with official build system and binaries when they are available. The problem arises when regular user tries to produce a custom build right here right now.
+
 One has to use *autotools* to build *gcc* version first. On the way you'll get files for MS VC++ build. It takes twice time to build everything.
 
-In most cases one already has CMake, python (3.2), and mingw (with perl and patch) installed. So it makes sense to build MS VC++ version right away without intermediate steps.
+In most cases one already has CMake, python (3.2), and MinGW (with perl and patch) installed. So it makes sense to build MS VC++ version right away without intermediate steps.
 
 ## How is it done
 
