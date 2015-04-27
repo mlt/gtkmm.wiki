@@ -21,3 +21,6 @@ Once git repo is cloned/updated as well as gtk+ submodule, CMake pulls prerequis
 
 * Debugging and patch submission to make gtkmm on Win32 even better.
 * As of now binaries depend on both *msvcrt.dll* and *msvcr90d.dll* (or alike). It worth a try to utilize ideas collected on [xchat-wdk wiki page](http://code.google.com/p/xchat-wdk/wiki/InfoNN) for binaries to depend solely on *msvcrt.dll*.
+
+## Similar projects
+- [GTKMM from scratch with VS2013 using project files](https://github.com/codekiddy2/Visual-Studio-gtkmm) Also see [this](http://gtkmm-installation.blogspot.ca/2015/01/gtkmm-installation-on-windows-step-by.html).
