@@ -1,0 +1,1 @@
+Some binaries can be found at my Dropbox at http://goo.gl/zkX4Y0 . The easiest way is to unpack those on top of MSYS2/mingw installation.
