@@ -10,7 +10,7 @@ pacman -S patch python2 git mingw-w64-i686-gtk3 mingw-w64-i686-gstreamer mingw-w
 
 if you are building  for 64 bit Windows, use
 ```
-pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-gstreamer mingw-w64-x86_64-gst-plugins-good
+pacman -S patch python2 git mingw-w64-x86_64-gtk3 mingw-w64-x86_64-gstreamer mingw-w64-x86_64-gst-plugins-good
 ```
 ### Getting the source
 Clone this git repo `git clone https://github.com/mlt/gtkmm.git` and make sure you are using branch with *msys2* support.
@@ -18,7 +18,7 @@ Clone this git repo `git clone https://github.com/mlt/gtkmm.git` and make sure y
 ### Generating import libraries
 Msys2 import libraries built with gcc are not compatible with MSVC. We can dump export table into library definition file and generate an import library off that with `a2lib.py`. For this, start Visual Studio command prompt, then start MSYS2 shell `C:\msys64\msys2_shell.bat` from there and run the following
 ```
-python2 a2lib.py --root=c:/msys64/mingw32
+python2 PROJECT_FOLDER/gtkmm/a2lib.py --root=c:/msys64/mingw32
 ```
 
 ### Configure CMake project & generate VC++ projects or makefiles
